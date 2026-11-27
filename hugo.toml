@@ -1,0 +1,5 @@
+baseURL = 'https://blog.airmole.cn/'
+languageCode = 'zh-cn'
+title = 'Airmole Blog'
+theme = 'PaperMod'
+
