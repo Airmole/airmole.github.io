@@ -1,5 +1,5 @@
 baseURL = 'https://blog.airmole.cn/'
-languageCode = 'zh-cn'
+languageCode = 'zh-Hans-CN'
 title = 'Airmole Blog'
 theme = 'PaperMod'
 
