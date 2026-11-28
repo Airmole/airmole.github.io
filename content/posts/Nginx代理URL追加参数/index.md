@@ -1,6 +1,6 @@
 +++
 date = '2026-11-28T13:26:49+08:00'
-draft = true
+draft = false
 title = 'Nginx代理URL追加参数'
 +++
 

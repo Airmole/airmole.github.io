@@ -3,12 +3,15 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://blog.airmole.cn/</loc>
-    <lastmod>2026-11-28T13:22:30+08:00</lastmod>
+    <lastmod>2026-11-28T13:26:49+08:00</lastmod>
   </url><url>
-    <loc>https://blog.airmole.cn/posts/nginx%E5%AF%B9%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95%E5%81%9A%E4%BB%A3%E7%90%86/</loc>
-    <lastmod>2026-11-28T13:22:30+08:00</lastmod>
+    <loc>https://blog.airmole.cn/posts/nginx%E4%BB%A3%E7%90%86url%E8%BF%BD%E5%8A%A0%E5%8F%82%E6%95%B0/</loc>
+    <lastmod>2026-11-28T13:26:49+08:00</lastmod>
   </url><url>
     <loc>https://blog.airmole.cn/posts/</loc>
+    <lastmod>2026-11-28T13:26:49+08:00</lastmod>
+  </url><url>
+    <loc>https://blog.airmole.cn/posts/nginx%E5%AF%B9%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95%E5%81%9A%E4%BB%A3%E7%90%86/</loc>
     <lastmod>2026-11-28T13:22:30+08:00</lastmod>
   </url><url>
     <loc>https://blog.airmole.cn/categories/</loc>

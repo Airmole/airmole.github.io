@@ -6,8 +6,36 @@
     <description>Recent content on Airmole Blog</description>
     <generator>Hugo</generator>
     <language>zh-Hans-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 13:22:30 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:26:49 +0800</lastBuildDate>
     <atom:link href="https://blog.airmole.cn/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nginx代理URL追加参数</title>
+      <link>https://blog.airmole.cn/posts/nginx%E4%BB%A3%E7%90%86url%E8%BF%BD%E5%8A%A0%E5%8F%82%E6%95%B0/</link>
+      <pubDate>Sat, 28 Nov 2026 13:26:49 +0800</pubDate>
+      <guid>https://blog.airmole.cn/posts/nginx%E4%BB%A3%E7%90%86url%E8%BF%BD%E5%8A%A0%E5%8F%82%E6%95%B0/</guid>
+      <description>&lt;h1 id=&#34;适用场景&#34;&gt;适用场景&lt;/h1&gt;
+&lt;p&gt;利用Nginx配置在请求的参数后面追加参数&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;#访问
+http://mywebsite.com/oneapi?field=22
+#实际访问
+https://api.somewhere.com/?field=22&amp;amp;apiKey=tiger
+&lt;/code&gt;&lt;/pre&gt;&lt;h1 id=&#34;初始配置文件&#34;&gt;初始配置文件&lt;/h1&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;server {
+      listen   80;
+      server_name  mywebsite.com;
+      location /oneapi{
+        proxy_pass         https://api.somewhere.com/;
+      }
+    }
+&lt;/code&gt;&lt;/pre&gt;&lt;h1 id=&#34;解决方法&#34;&gt;解决方法&lt;/h1&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;set $delimeter &amp;#34;&amp;#34;;
+if ($is_args) {
+    set $delimeter &amp;#34;&amp;amp;&amp;#34;;
+}
+set $args $args${delimeter}apiKey=tiger;
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;经过测试，这个可以用。且$ args为空，也有效。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Nginx对指定目录做代理</title>
       <link>https://blog.airmole.cn/posts/nginx%E5%AF%B9%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95%E5%81%9A%E4%BB%A3%E7%90%86/</link>

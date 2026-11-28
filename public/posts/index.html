@@ -131,6 +131,23 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">Nginx代理URL追加参数
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>适用场景 利用Nginx配置在请求的参数后面追加参数
+例如：
+#访问 http://mywebsite.com/oneapi?field=22 #实际访问 https://api.somewhere.com/?field=22&amp;apiKey=tiger 初始配置文件 server { listen 80; server_name mywebsite.com; location /oneapi{ proxy_pass https://api.somewhere.com/; } } 解决方法 set $delimeter &#34;&#34;; if ($is_args) { set $delimeter &#34;&amp;&#34;; } set $args $args${delimeter}apiKey=tiger; 经过测试，这个可以用。且$ args为空，也有效。
+</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-11-28T13:26:49+08:00'>2026年11月28日</span></footer>
+  <a class="entry-link" aria-label="post link to Nginx代理URL追加参数" href="https://blog.airmole.cn/posts/nginx%E4%BB%A3%E7%90%86url%E8%BF%BD%E5%8A%A0%E5%8F%82%E6%95%B0/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">Nginx对指定目录做代理
     </h2>
   </header>
