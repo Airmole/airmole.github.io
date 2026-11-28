@@ -4,8 +4,6 @@ draft = false
 title = 'composer包开发调试'
 +++
 
-# composer包开发调试
-
 ## 项目声明
 
 ```composer.json
